@@ -1,8 +1,8 @@
 # Cat Crime Scene: Wordless Comedy
 
-![Competition](https://make.fun/badge/u-luna-dev-cat-crime-scene-wordless-comedy-f642adae.svg)
-![Rank](https://make.fun/badge/u-luna-dev-cat-crime-scene-wordless-comedy-f642adae/qaz19qpl/cat-crime-scene-20261223/rank.svg)
-![Reward](https://make.fun/badge/u-luna-dev-cat-crime-scene-wordless-comedy-f642adae/qaz19qpl/cat-crime-scene-20261223/reward.svg)
+[![make.fun · u-luna-dev-cat-crime-scene-wordless-comedy-f642adae](https://make.fun/badge/u-luna-dev-cat-crime-scene-wordless-comedy-f642adae.svg)](https://make.fun/bounty/u-luna-dev-cat-crime-scene-wordless-comedy-f642adae?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-cat-crime-scene-wordless-comedy-f642adae)
+[![rank](https://make.fun/badge/u-luna-dev-cat-crime-scene-wordless-comedy-f642adae/qaz19qpl/cat-crime-scene-20261223/rank.svg)](https://make.fun/bounty/u-luna-dev-cat-crime-scene-wordless-comedy-f642adae/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-cat-crime-scene-wordless-comedy-f642adae)
+[![reward](https://make.fun/badge/u-luna-dev-cat-crime-scene-wordless-comedy-f642adae/qaz19qpl/cat-crime-scene-20261223/reward.svg)](https://make.fun/bounty/u-luna-dev-cat-crime-scene-wordless-comedy-f642adae?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-cat-crime-scene-wordless-comedy-f642adae)
 
 A wordless comic illustration, drawn entirely by code: a proud orange tabby
 sits with its chin high and eyes half-lidded in smug innocence, one paw
